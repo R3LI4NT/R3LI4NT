@@ -84,7 +84,7 @@
       <br>VMware
     </td>
     <td align="center"  width="96">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=virtualbox&theme=#242938" width="55" height="55"/>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/VirtualBox_2024.png" width="55" height="55"/>
       <br>VirtualBox
     </td>
     <td align="center"  width="96">
