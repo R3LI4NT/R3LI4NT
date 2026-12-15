@@ -88,7 +88,7 @@
       <br>VirtualBox
     </td>
     <td align="center"  width="96">
-        <img src="https://images.icon-icons.com/3053/PNG/512/burp_suite_alt_macos_bigsur_icon_190318.png&theme=#242938" width="55" height="55"/>
+        <img src="https://images.icon-icons.com/3053/PNG/512/burp_suite_alt_macos_bigsur_icon_190318.png" width="55" height="55"/>
       <br>Burp Suite
     </td>
   </tr>
