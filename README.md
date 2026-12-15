@@ -55,7 +55,7 @@
       <br>Powershell
     </td>
     <td align="center" width="96">
-        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111432.png" alt="icon" width="65" height="65" />
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111432.png" alt="icon" width="60" height="60" />
       <br>Github
     </td>
     <td align="center" width="96">
