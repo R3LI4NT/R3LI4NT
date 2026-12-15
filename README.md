@@ -68,7 +68,7 @@
         <img src="https://skillicons.dev/icons?i=photoshop" alt="icon" width="55" height="55" />
       <br>Photoshop
     <td align="center" width="96"> 
-        <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/VEGAS_Pro_icon.png" width="55" height="55"/>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/VEGAS_Pro_icon.png" width="52" height="52"/>
       <br>Vegas Pro
     </td>
     <td align="center" width="96">
