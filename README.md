@@ -68,7 +68,7 @@
         <img src="https://skillicons.dev/icons?i=photoshop" alt="icon" width="55" height="55" />
       <br>Photoshop
     <td align="center" width="96"> 
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=vegaspro&theme=#242938" width="55" height="55"/>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/VEGAS_Pro_icon.png" width="55" height="55"/>
       <br>Vegas Pro
     </td>
     <td align="center" width="96">
@@ -88,7 +88,7 @@
       <br>VirtualBox
     </td>
     <td align="center"  width="96">
-        <img src="https://images.icon-icons.com/3053/PNG/512/burp_suite_alt_macos_bigsur_icon_190318.png" width="55" height="55"/>
+        <img src="https://images.icon-icons.com/3053/PNG/512/burp_suite_alt_macos_bigsur_icon_190318.png" width="53" height="53"/>
       <br>Burp Suite
     </td>
   </tr>
