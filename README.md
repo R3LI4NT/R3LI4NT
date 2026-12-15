@@ -25,7 +25,7 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="icon" width="65" height="57" />
+        <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png" alt="icon" width="65" height="60" />
       <br>C#
     </td>
     <td align="center" width="96">
