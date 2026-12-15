@@ -80,7 +80,7 @@
       <br>Windows
     </td>
     <td align="center"  width="96">
-        <img src="https://go-skill-icons.vercel.app/api/icons?i=vmwareworkstation&theme=#242938" width="55" height="55"/>
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vmware_workstation_16_icon.svg/3840px-Vmware_workstation_16_icon.svg.png" width="50" height="50"/>
       <br>VMware
     </td>
     <td align="center"  width="96">
